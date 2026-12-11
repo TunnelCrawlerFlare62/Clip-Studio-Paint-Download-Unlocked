@@ -8,7 +8,7 @@ After the three-month trial period, no activation is required. No trial period i
 1. Unzip archive (password csp) in any folder
 2. Install the program itself using "CSP_515w_setup"
 3. After installation, go to the "update" folder and open "CSP_515w_update" and install it, first closing the CSP itself
-4. After installing the crack, everything should work. If it doesn't, try opening the crack as an administrator.
+4. After installing the crack, everything should work. If it doesn't, try opening the crack as an administrator
 
 <img width="1280" height="720" alt="csp art" src="https://github.com/user-attachments/assets/ffda8db0-a8de-4dda-9061-a5d52c3f3b36" />
 
